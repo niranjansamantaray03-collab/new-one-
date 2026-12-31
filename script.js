@@ -196,7 +196,7 @@ document.addEventListener("DOMContentLoaded", () => {
       formSubmit: "Continue to Email ↗",
 
       robotFooter: "Powered by ParaRobo · Your digital guide",
-      robotGreeting: "Hello! How are you? 👋\nI'm your ParaRobo assistant. Which section would you like to explore today?",
+      robotGreeting: "Hello! How are you? \nI'm your ParaRobo assistant. Which section would you like to explore today?",
       robotPrompt: "Choose a section below or type its name.",
       robotPlaceholder: "Ask me something...",
       robotOnline: "Online · Here to help",
@@ -387,7 +387,7 @@ document.addEventListener("DOMContentLoaded", () => {
       formSubmit: "ईमेल पर आगे बढ़ें ↗",
 
       robotFooter: "ParaRobo द्वारा · आपका डिजिटल सहायक",
-      robotGreeting: "नमस्ते! आप कैसे हैं? 👋\nमैं आपका ParaRobo सहायक हूँ। आज आप वेबसाइट का कौन-सा भाग देखना चाहेंगे?",
+      robotGreeting: "नमस्ते! आप कैसे हैं? \nमैं आपका ParaRobo सहायक हूँ। आज आप वेबसाइट का कौन-सा भाग देखना चाहेंगे?",
       robotPrompt: "नीचे कोई सेक्शन चुनें या उसका नाम लिखें।",
       robotPlaceholder: "मुझसे कुछ पूछें...",
       robotOnline: "ऑनलाइन · आपकी सहायता के लिए",
@@ -578,7 +578,7 @@ document.addEventListener("DOMContentLoaded", () => {
       formSubmit: "ଇମେଲ୍ କୁ ଆଗକୁ ବଢ଼ନ୍ତୁ ↗",
 
       robotFooter: "ParaRobo ଦ୍ୱାରା · ଆପଣଙ୍କ ଡିଜିଟାଲ୍ ସହାୟକ",
-      robotGreeting: "ନମସ୍କାର! ଆପଣ କେମିତି ଅଛନ୍ତି? 👋\nମୁଁ ଆପଣଙ୍କ ParaRobo ସହାୟକ। ଆଜି ଆପଣ ୱେବସାଇଟ୍ ର କେଉଁ ବିଭାଗ ଦେଖିବାକୁ ଚାହାଁନ୍ତି?",
+      robotGreeting: "ନମସ୍କାର! ଆପଣ କେମିତି ଅଛନ୍ତି? \nମୁଁ ଆପଣଙ୍କ ParaRobo ସହାୟକ। ଆଜି ଆପଣ ୱେବସାଇଟ୍ ର କେଉଁ ବିଭାଗ ଦେଖିବାକୁ ଚାହାଁନ୍ତି?",
       robotPrompt: "ନିମ୍ନରୁ ଏକ ବିଭାଗ ବାଛନ୍ତୁ କିମ୍ବା ଏହାର ନାମ ଲେଖନ୍ତୁ।",
       robotPlaceholder: "ମୋତେ କିଛି ପଚାରନ୍ତୁ...",
       robotOnline: "ଅନଲାଇନ୍ · ସହାୟତା ପାଇଁ ପ୍ରସ୍ତୁତ",
