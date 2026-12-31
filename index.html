@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#092e2b">
+  <meta name="theme-color" content="#080b12">
   <meta name="description" content="ParaRobo Infotech — technology, creativity and innovation.">
   <title>ParaRobo | Ideas Into Innovation</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
@@ -18,26 +19,43 @@
 
 <div class="progress" id="pageProgress"></div>
 
+<!-- HEADER -->
 <header class="header">
   <div class="nav-wrap">
-    <a href="#home" class="brand">
+
+    <a href="#home" class="brand" aria-label="ParaRobo home">
       <img src="images/brand/logo-pararobo.png" alt="ParaRobo">
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
 
     <nav class="navigation" id="mainNav">
-      <a href="#home">Home</a>
-      <a href="#odisha">Odisha</a>
-      <a href="#about">About Us</a>
-      <a href="#journey">Our Journey</a>
-      <a href="#services">Services</a>
-      <a href="#industries">Industries</a>
-      <a href="#process">Our Process</a>
-      <a href="#faq">FAQ</a>
-      <button class="nav-button open-contact">Let's Connect ↗</button>
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#odisha" data-i18n="navOdisha">Odisha</a>
+      <a href="#about" data-i18n="navAbout">About Us</a>
+      <a href="#journey" data-i18n="navJourney">Our Journey</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#industries" data-i18n="navIndustries">Industries</a>
+      <a href="#process" data-i18n="navProcess">Our Process</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
+
+      <!-- LANGUAGE SELECTOR -->
+      <div class="language-selector">
+        <span class="language-icon">文</span>
+        <select id="languageSelect" aria-label="Choose website language">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="or">ଓଡ଼ିଆ</option>
+        </select>
+      </div>
+
+      <button class="nav-button open-contact" data-i18n="connect">
+        Let's Connect ↗
+      </button>
     </nav>
   </div>
 </header>
@@ -59,19 +77,34 @@
   <div class="hero-overlay"></div>
 
   <div class="hero-content reveal">
-    <span class="eyebrow light">BHUBANESWAR · ODISHA · INDIA</span>
-    <h1>Building what's next.<em>Rooted in possibility.</em></h1>
-    <p>We bring technology, creativity and engineering together to transform ideas into meaningful possibilities.</p>
+    <span class="eyebrow light" data-i18n="heroEyebrow">
+      BHUBANESWAR · ODISHA · INDIA
+    </span>
+
+    <h1>
+      <span data-i18n="heroTitle">Building what's next.</span>
+      <em data-i18n="heroEmphasis">Rooted in possibility.</em>
+    </h1>
+
+    <p data-i18n="heroDescription">
+      We bring technology, creativity and engineering together to transform
+      ideas into meaningful possibilities.
+    </p>
 
     <div class="hero-buttons">
-      <button class="gold-button open-contact">Let's Connect ↗</button>
-      <a href="#odisha" class="outline-button">Discover Odisha ↓</a>
+      <button class="gold-button open-contact" data-i18n="connect">
+        Let's Connect ↗
+      </button>
+
+      <a href="#odisha" class="outline-button" data-i18n="discoverOdisha">
+        Discover Odisha ↓
+      </a>
     </div>
   </div>
 
   <div class="hero-bottom">
-    <span>01 / THE BEGINNING</span>
-    <span>SCROLL TO EXPLORE ↓</span>
+    <span data-i18n="heroBeginning">01 / THE BEGINNING</span>
+    <span data-i18n="scrollExplore">SCROLL TO EXPLORE ↓</span>
   </div>
 
   <div class="hero-indicators" id="heroIndicators"></div>
@@ -80,23 +113,33 @@
 <!-- ODISHA -->
 <section class="odisha section" id="odisha">
   <div class="container">
+
     <div class="section-heading reveal">
       <div>
-        <span class="eyebrow">01 — A PLACE THAT INSPIRES</span>
-        <h2>Odisha, <em>in all its glory.</em></h2>
+        <span class="eyebrow" data-i18n="odishaEyebrow">
+          01 — A PLACE THAT INSPIRES
+        </span>
+        <h2>
+          <span data-i18n="odishaTitle">Odisha,</span>
+          <em data-i18n="odishaEmphasis">in all its glory.</em>
+        </h2>
       </div>
-      <p>A land of timeless heritage, vibrant culture and places that inspire generations.</p>
+
+      <p data-i18n="odishaDescription">
+        A land of timeless heritage, vibrant culture and places that inspire generations.
+      </p>
     </div>
 
     <div class="odisha-grid">
+
       <article class="place-card reveal">
         <div class="place-image">
           <img src="images/odisha/images2.jpg" alt="Bhubaneswar">
           <span>01 / THE CITY</span>
         </div>
         <div class="place-info">
-          <h3>Bhubaneswar</h3>
-          <p>The Temple City</p>
+          <h3 data-i18n="bhubaneswar">Bhubaneswar</h3>
+          <p data-i18n="bhubaneswarDesc">The Temple City</p>
         </div>
       </article>
 
@@ -106,8 +149,8 @@
           <span>02 / HERITAGE</span>
         </div>
         <div class="place-info">
-          <h3>Konark</h3>
-          <p>The Sun Temple</p>
+          <h3 data-i18n="konark">Konark</h3>
+          <p data-i18n="konarkDesc">The Sun Temple</p>
         </div>
       </article>
 
@@ -117,8 +160,8 @@
           <span>03 / HISTORY</span>
         </div>
         <div class="place-info">
-          <h3>Udayagiri</h3>
-          <p>Ancient rock-cut heritage</p>
+          <h3 data-i18n="udayagiri">Udayagiri</h3>
+          <p data-i18n="udayagiriDesc">Ancient rock-cut heritage</p>
         </div>
       </article>
 
@@ -128,10 +171,11 @@
           <span>04 / CULTURE</span>
         </div>
         <div class="place-info">
-          <h3>Chhena Poda</h3>
-          <p>A taste of Odisha</p>
+          <h3 data-i18n="chhenaPoda">Chhena Poda</h3>
+          <p data-i18n="chhenaPodaDesc">A taste of Odisha</p>
         </div>
       </article>
+
     </div>
   </div>
 </section>
@@ -139,24 +183,37 @@
 <!-- ABOUT -->
 <section class="about section-dark" id="about">
   <div class="container about-layout">
+
     <div class="about-logo reveal">
       <div class="logo-glow"></div>
       <img src="images/brand/logo-pararobo.png" alt="ParaRobo Infotech logo">
-      <span>IDEAS INTO INNOVATION</span>
+      <span data-i18n="brandTagline">IDEAS INTO INNOVATION</span>
     </div>
 
     <div class="about-copy reveal">
-      <span class="eyebrow light">02 — WHO WE ARE</span>
-      <h2>Technology with <em>purpose.</em></h2>
+      <span class="eyebrow light" data-i18n="aboutEyebrow">
+        02 — WHO WE ARE
+      </span>
 
-      <p>
-        Founded in 2017, Pararobo Infotech has rapidly established itself as one of the best in Nagpur for customized software solutions and digital marketing services. Over the years, the company has expanded its expertise, offering innovative web development, software development, and SEO strategies. With a strong commitment to excellence, Pararobo Infotech continues to empower businesses across various sectors, helping them achieve remarkable digital success.
+      <h2>
+        <span data-i18n="aboutTitle">Technology with</span>
+        <em data-i18n="aboutEmphasis">purpose.</em>
+      </h2>
+
+      <p data-i18n="aboutDescription">
+        Founded in 2017, Pararobo Infotech has rapidly established itself
+        as one of the best in Nagpur for customized software solutions and
+        digital marketing services. Over the years, the company has expanded
+        its expertise, offering innovative web development, software
+        development, and SEO strategies. With a strong commitment to
+        excellence, Pararobo Infotech continues to empower businesses across
+        various sectors, helping them achieve remarkable digital success.
       </p>
 
       <div class="about-tags">
-        <span>Software Development</span>
-        <span>Digital Marketing</span>
-        <span>Web Development</span>
+        <span data-i18n="tagSoftware">Software Development</span>
+        <span data-i18n="tagMarketing">Digital Marketing</span>
+        <span data-i18n="tagWeb">Web Development</span>
         <span>SEO</span>
       </div>
     </div>
@@ -165,139 +222,209 @@
   <div class="container stats-box reveal">
     <div class="stat-item">
       <span class="stat-number">50+</span>
-      <span class="stat-label">Happy Clients</span>
+      <span class="stat-label" data-i18n="statClients">Happy Clients</span>
     </div>
     <div class="stat-item">
       <span class="stat-number">120+</span>
-      <span class="stat-label">Projects Completed</span>
+      <span class="stat-label" data-i18n="statProjects">Projects Completed</span>
     </div>
     <div class="stat-item">
       <span class="stat-number">9+</span>
-      <span class="stat-label">Years Experience</span>
+      <span class="stat-label" data-i18n="statExperience">Years Experience</span>
     </div>
     <div class="stat-item">
       <span class="stat-number">24/7</span>
-      <span class="stat-label">Dedicated Support</span>
+      <span class="stat-label" data-i18n="statSupport">Dedicated Support</span>
     </div>
   </div>
 </section>
 
-<!-- JOURNEY -->
+<!-- JOURNEY / WINDING ROAD -->
 <section class="road-section section" id="journey">
   <div class="container">
+
     <div class="road-heading reveal">
-      <span class="eyebrow">03 — THE JOURNEY CONTINUES</span>
-      <h2>Every great idea<br>starts with a <em>road ahead.</em></h2>
-      <p>Explore how curiosity becomes possibility.</p>
+      <span class="eyebrow" data-i18n="journeyEyebrow">
+        03 — THE JOURNEY CONTINUES
+      </span>
+
+      <h2>
+        <span data-i18n="journeyTitle">Every great idea</span><br>
+        <span data-i18n="journeyTitle2">starts with a</span>
+        <em data-i18n="journeyEmphasis">road ahead.</em>
+      </h2>
+
+      <p data-i18n="journeyDescription">
+        Explore how curiosity becomes possibility.
+      </p>
     </div>
 
     <div class="road">
-      <svg class="road-svg" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
-        <path class="road-shadow" d="M500 0 C500 130 150 100 170 270 S850 350 820 510 S150 620 180 790 S650 870 650 1000"/>
-        <path class="road-line" d="M500 0 C500 130 150 100 170 270 S850 350 820 510 S150 620 180 790 S650 870 650 1000"/>
-        <path class="road-dashes" d="M500 0 C500 130 150 100 170 270 S850 350 820 510 S150 620 180 790 S650 870 650 1000"/>
 
-        <!-- Moving industry logos are positioned by JavaScript on this exact road path. -->
+      <svg class="road-svg" viewBox="0 0 1000 1000"
+        preserveAspectRatio="none" aria-hidden="true">
+
+        <path class="road-shadow"
+          d="M500 0 C500 130 150 100 170 270 S850 350 820 510 S150 620 180 790 S650 870 650 1000"/>
+
+        <path class="road-line"
+          d="M500 0 C500 130 150 100 170 270 S850 350 820 510 S150 620 180 790 S650 870 650 1000"/>
+
+        <path class="road-dashes"
+          d="M500 0 C500 130 150 100 170 270 S850 350 820 510 S150 620 180 790 S650 870 650 1000"/>
+
         <g class="road-logo-layer" id="roadLogoLayer"></g>
       </svg>
 
       <article class="road-card road-one reveal">
         <span class="road-number">01</span>
-        <small>THE BEGINNING</small>
-        <h3>Ideas begin here.</h3>
-        <p>Every possibility starts with a question and the courage to imagine.</p>
+        <small data-i18n="roadOneLabel">THE BEGINNING</small>
+        <h3 data-i18n="roadOneTitle">Ideas begin here.</h3>
+        <p data-i18n="roadOneText">
+          Every possibility starts with a question and the courage to imagine.
+        </p>
       </article>
 
       <article class="road-card road-two reveal">
         <span class="road-number">02</span>
-        <small>THE EXPLORATION</small>
-        <h3>Think beyond limits.</h3>
-        <p>We explore technology, creativity and new ways to approach challenges.</p>
+        <small data-i18n="roadTwoLabel">THE EXPLORATION</small>
+        <h3 data-i18n="roadTwoTitle">Think beyond limits.</h3>
+        <p data-i18n="roadTwoText">
+          We explore technology, creativity and new ways to approach challenges.
+        </p>
       </article>
 
       <article class="road-card road-three reveal">
         <span class="road-number">03</span>
-        <small>THE CREATION</small>
-        <h3>Make ideas real.</h3>
-        <p>We bring concepts to life through thoughtful engineering and innovation.</p>
+        <small data-i18n="roadThreeLabel">THE CREATION</small>
+        <h3 data-i18n="roadThreeTitle">Make ideas real.</h3>
+        <p data-i18n="roadThreeText">
+          We bring concepts to life through thoughtful engineering and innovation.
+        </p>
       </article>
 
       <article class="road-card road-four reveal">
         <span class="road-number">04</span>
-        <small>THE DESTINATION</small>
-        <h3>Possibility defines us.</h3>
-        <p>We build technology that creates meaningful possibilities for tomorrow.</p>
-        <a href="#services">Explore the services ahead ↓</a>
+        <small data-i18n="roadFourLabel">THE DESTINATION</small>
+        <h3 data-i18n="roadFourTitle">Possibility defines us.</h3>
+        <p data-i18n="roadFourText">
+          We build technology that creates meaningful possibilities for tomorrow.
+        </p>
+        <a href="#services" data-i18n="roadExplore">
+          Explore the services ahead ↓
+        </a>
       </article>
+
     </div>
 
     <div class="road-ending reveal">
-      <span>THE ROAD DOESN'T END HERE</span>
-      <h3>What's next is yours to imagine.</h3>
-      <button class="gold-button open-contact">Discover what we can build ↗</button>
+      <span data-i18n="roadEndingLabel">THE ROAD DOESN'T END HERE</span>
+      <h3 data-i18n="roadEndingTitle">
+        What's next is yours to imagine.
+      </h3>
+      <button class="gold-button open-contact" data-i18n="roadEndingButton">
+        Discover what we can build ↗
+      </button>
     </div>
+
   </div>
 </section>
 
 <!-- SERVICES -->
 <section class="services section" id="services">
   <div class="container">
+
     <div class="section-heading reveal">
       <div>
-        <span class="eyebrow">04 — WHAT WE DO</span>
-        <h2>Technology that<br><em>moves things forward.</em></h2>
+        <span class="eyebrow" data-i18n="servicesEyebrow">
+          04 — WHAT WE DO
+        </span>
+        <h2>
+          <span data-i18n="servicesTitle">Technology that</span><br>
+          <em data-i18n="servicesEmphasis">moves things forward.</em>
+        </h2>
       </div>
-      <p>From the first sketch to the final solution, we explore technology with a practical mindset.</p>
+
+      <p data-i18n="servicesDescription">
+        From the first sketch to the final solution, we explore technology
+        with a practical mindset.
+      </p>
     </div>
 
     <div class="service-grid">
+
       <article class="service-card reveal">
         <span class="service-number">01 / ROBOTICS</span>
         <div class="service-symbol">⌘</div>
-        <h3>Robotics & Engineering</h3>
-        <p>Robotic concepts, intelligent machines and engineering solutions.</p>
-        <button class="service-link" data-service="robotics">Explore this service ↗</button>
+        <h3 data-i18n="serviceRobotics">Robotics & Engineering</h3>
+        <p data-i18n="serviceRoboticsDesc">
+          Robotic concepts, intelligent machines and engineering solutions.
+        </p>
+        <button class="service-link" data-service="robotics" data-i18n="exploreService">
+          Explore this service ↗
+        </button>
       </article>
 
       <article class="service-card reveal">
         <span class="service-number">02 / INTELLIGENCE</span>
         <div class="service-symbol">AI</div>
-        <h3>AI & Machine Learning</h3>
-        <p>Intelligent systems that turn information into insight and action.</p>
-        <button class="service-link" data-service="ai">Explore this service ↗</button>
+        <h3 data-i18n="serviceAI">AI & Machine Learning</h3>
+        <p data-i18n="serviceAIDesc">
+          Intelligent systems that turn information into insight and action.
+        </p>
+        <button class="service-link" data-service="ai" data-i18n="exploreService">
+          Explore this service ↗
+        </button>
       </article>
 
       <article class="service-card reveal">
         <span class="service-number">03 / DIGITAL</span>
         <div class="service-symbol">▤</div>
-        <h3>Web & App Development</h3>
-        <p>Useful digital platforms, applications and online experiences.</p>
-        <button class="service-link" data-service="web">Explore this service ↗</button>
+        <h3 data-i18n="serviceWeb">Web & App Development</h3>
+        <p data-i18n="serviceWebDesc">
+          Useful digital platforms, applications and online experiences.
+        </p>
+        <button class="service-link" data-service="web" data-i18n="exploreService">
+          Explore this service ↗
+        </button>
       </article>
 
       <article class="service-card reveal">
         <span class="service-number">04 / LEARNING</span>
         <div class="service-symbol">✳</div>
-        <h3>STEM & Innovation</h3>
-        <p>Technology learning through experimentation and creative thinking.</p>
-        <button class="service-link" data-service="stem">Explore this service ↗</button>
+        <h3 data-i18n="serviceSTEM">STEM & Innovation</h3>
+        <p data-i18n="serviceSTEMDesc">
+          Technology learning through experimentation and creative thinking.
+        </p>
+        <button class="service-link" data-service="stem" data-i18n="exploreService">
+          Explore this service ↗
+        </button>
       </article>
 
       <article class="service-card reveal">
         <span class="service-number">05 / AUTOMATION</span>
         <div class="service-symbol">⚙</div>
-        <h3>Automation & IoT</h3>
-        <p>Connected devices, intelligent workflows and practical automation.</p>
-        <button class="service-link" data-service="automation">Explore this service ↗</button>
+        <h3 data-i18n="serviceAutomation">Automation & IoT</h3>
+        <p data-i18n="serviceAutomationDesc">
+          Connected devices, intelligent workflows and practical automation.
+        </p>
+        <button class="service-link" data-service="automation" data-i18n="exploreService">
+          Explore this service ↗
+        </button>
       </article>
 
       <article class="service-card reveal">
         <span class="service-number">06 / DESIGN</span>
         <div class="service-symbol">◇</div>
-        <h3>Digital Experiences</h3>
-        <p>Thoughtful interfaces and engaging digital experiences.</p>
-        <button class="service-link" data-service="design">Explore this service ↗</button>
+        <h3 data-i18n="serviceDesign">Digital Experiences</h3>
+        <p data-i18n="serviceDesignDesc">
+          Thoughtful interfaces and engaging digital experiences.
+        </p>
+        <button class="service-link" data-service="design" data-i18n="exploreService">
+          Explore this service ↗
+        </button>
       </article>
+
     </div>
   </div>
 </section>
@@ -305,72 +432,114 @@
 <!-- INDUSTRIES -->
 <section class="industries section-dark" id="industries">
   <div class="container">
+
     <div class="industry-heading reveal">
-      <span class="eyebrow light">05 — INDUSTRIES WE EXPLORE</span>
-      <h2>Ideas that connect<br><em>across industries.</em></h2>
-      <p>We explore how technology can create new possibilities across different sectors.</p>
+      <span class="eyebrow light" data-i18n="industriesEyebrow">
+        05 — INDUSTRIES WE EXPLORE
+      </span>
+
+      <h2>
+        <span data-i18n="industriesTitle">Ideas that connect</span><br>
+        <em data-i18n="industriesEmphasis">across industries.</em>
+      </h2>
+
+      <p data-i18n="industriesDescription">
+        We explore how technology can create new possibilities across different sectors.
+      </p>
     </div>
+
   </div>
 
   <div class="logo-marquee">
     <div class="logo-track">
-      <div class="industry-logo"><img src="images/logos/agri.jpg" alt="Agriculture"><span>Agriculture</span></div>
-      <div class="industry-logo"><img src="images/logos/cyber.jpg" alt="Cybersecurity"><span>Cybersecurity</span></div>
-      <div class="industry-logo"><img src="images/logos/hospital.jpg" alt="Healthcare"><span>Healthcare</span></div>
-      <div class="industry-logo"><img src="images/logos/hospitality.jpg" alt="Hospitality"><span>Hospitality</span></div>
-      <div class="industry-logo"><img src="images/logos/legal.jpg" alt="Legal and Finance"><span>Legal & Finance</span></div>
-      <div class="industry-logo"><img src="images/logos/media.jpg" alt="Media"><span>Media</span></div>
-      <div class="industry-logo"><img src="images/logos/realestate.jpg" alt="Real Estate"><span>Real Estate</span></div>
-      <div class="industry-logo"><img src="images/logos/startup.jpg" alt="Startups"><span>Startups</span></div>
 
-      <div class="industry-logo"><img src="images/logos/agri.jpg" alt="Agriculture"><span>Agriculture</span></div>
-      <div class="industry-logo"><img src="images/logos/cyber.jpg" alt="Cybersecurity"><span>Cybersecurity</span></div>
-      <div class="industry-logo"><img src="images/logos/hospital.jpg" alt="Healthcare"><span>Healthcare</span></div>
-      <div class="industry-logo"><img src="images/logos/hospitality.jpg" alt="Hospitality"><span>Hospitality</span></div>
-      <div class="industry-logo"><img src="images/logos/legal.jpg" alt="Legal and Finance"><span>Legal & Finance</span></div>
-      <div class="industry-logo"><img src="images/logos/media.jpg" alt="Media"><span>Media</span></div>
-      <div class="industry-logo"><img src="images/logos/realestate.jpg" alt="Real Estate"><span>Real Estate</span></div>
-      <div class="industry-logo"><img src="images/logos/startup.jpg" alt="Startups"><span>Startups</span></div>
+      <div class="industry-logo"><img src="images/logos/agri.jpg" alt="Agriculture"><span data-i18n="industryAgriculture">Agriculture</span></div>
+      <div class="industry-logo"><img src="images/logos/cyber.jpg" alt="Cybersecurity"><span data-i18n="industryCyber">Cybersecurity</span></div>
+      <div class="industry-logo"><img src="images/logos/hospital.jpg" alt="Healthcare"><span data-i18n="industryHealthcare">Healthcare</span></div>
+      <div class="industry-logo"><img src="images/logos/hospitality.jpg" alt="Hospitality"><span data-i18n="industryHospitality">Hospitality</span></div>
+      <div class="industry-logo"><img src="images/logos/legal.jpg" alt="Finance"><span data-i18n="industryFinance">Finance</span></div>
+      <div class="industry-logo"><img src="images/logos/media.jpg" alt="Media"><span data-i18n="industryMedia">Media</span></div>
+      <div class="industry-logo"><img src="images/logos/realestate.jpg" alt="Real Estate"><span data-i18n="industryRealEstate">Real Estate</span></div>
+      <div class="industry-logo"><img src="images/logos/startup.jpg" alt="Startups"><span data-i18n="industryStartups">Startups</span></div>
+
+      <!-- DUPLICATED ITEMS FOR CONTINUOUS MARQUEE -->
+      <div class="industry-logo" aria-hidden="true"><img src="images/logos/agri.jpg" alt=""><span data-i18n="industryAgriculture">Agriculture</span></div>
+      <div class="industry-logo" aria-hidden="true"><img src="images/logos/cyber.jpg" alt=""><span data-i18n="industryCyber">Cybersecurity</span></div>
+      <div class="industry-logo" aria-hidden="true"><img src="images/logos/hospital.jpg" alt=""><span data-i18n="industryHealthcare">Healthcare</span></div>
+      <div class="industry-logo" aria-hidden="true"><img src="images/logos/hospitality.jpg" alt=""><span data-i18n="industryHospitality">Hospitality</span></div>
+      <div class="industry-logo" aria-hidden="true"><img src="images/logos/legal.jpg" alt=""><span data-i18n="industryLegal">Finance</span></div>
+      <div class="industry-logo" aria-hidden="true"><img src="images/logos/media.jpg" alt=""><span data-i18n="industryMedia">Media</span></div>
+      <div class="industry-logo" aria-hidden="true"><img src="images/logos/realestate.jpg" alt=""><span data-i18n="industryRealEstate">Real Estate</span></div>
+      <div class="industry-logo" aria-hidden="true"><img src="images/logos/startup.jpg" alt=""><span data-i18n="industryStartups">Startups</span></div>
+
     </div>
   </div>
 
   <div class="industry-bottom container">
-    <button class="outline-button open-contact">Explore a collaboration ↗</button>
+    <button class="outline-button open-contact" data-i18n="industryContact">
+      Explore a collaboration ↗
+    </button>
   </div>
 </section>
 
 <!-- PROCESS -->
 <section class="process section" id="process">
   <div class="container">
+
     <div class="section-heading reveal">
       <div>
-        <span class="eyebrow">06 — HOW WE WORK</span>
-        <h2>From a spark to<br><em>something extraordinary.</em></h2>
+        <span class="eyebrow" data-i18n="processEyebrow">
+          06 — HOW WE WORK
+        </span>
+        <h2>
+          <span data-i18n="processTitle">From a spark to</span><br>
+          <em data-i18n="processEmphasis">something extraordinary.</em>
+        </h2>
       </div>
-      <p>A thoughtful process turns ambitious ideas into practical outcomes.</p>
+
+      <p data-i18n="processDescription">
+        A thoughtful process turns ambitious ideas into practical outcomes.
+      </p>
     </div>
 
     <div class="process-grid">
+
       <article class="process-step reveal">
-        <span>01</span><small>DISCOVER</small>
-        <h3>Understand</h3>
-        <p>We listen, ask questions and understand the challenge.</p>
+        <span>01</span>
+        <small data-i18n="processDiscover">DISCOVER</small>
+        <h3 data-i18n="processUnderstand">Understand</h3>
+        <p data-i18n="processUnderstandDesc">
+          We listen, ask questions and understand the challenge.
+        </p>
       </article>
+
       <article class="process-step reveal">
-        <span>02</span><small>ENVISION</small>
-        <h3>Imagine</h3>
-        <p>We explore approaches and define the direction.</p>
+        <span>02</span>
+        <small data-i18n="processEnvision">ENVISION</small>
+        <h3 data-i18n="processImagine">Imagine</h3>
+        <p data-i18n="processImagineDesc">
+          We explore approaches and define the direction.
+        </p>
       </article>
+
       <article class="process-step reveal">
-        <span>03</span><small>CREATE</small>
-        <h3>Engineer</h3>
-        <p>We design, develop, test and refine the solution.</p>
+        <span>03</span>
+        <small data-i18n="processCreate">CREATE</small>
+        <h3 data-i18n="processEngineer">Engineer</h3>
+        <p data-i18n="processEngineerDesc">
+          We design, develop, test and refine the solution.
+        </p>
       </article>
+
       <article class="process-step reveal">
-        <span>04</span><small>EVOLVE</small>
-        <h3>Improve</h3>
-        <p>We learn from outcomes and keep making the experience better.</p>
+        <span>04</span>
+        <small data-i18n="processEvolve">EVOLVE</small>
+        <h3 data-i18n="processImprove">Improve</h3>
+        <p data-i18n="processImproveDesc">
+          We learn from outcomes and keep making the experience better.
+        </p>
       </article>
+
     </div>
   </div>
 </section>
@@ -378,94 +547,161 @@
 <!-- PARAROBO APPROACH -->
 <section class="why-section section-dark">
   <div class="container why-layout">
+
     <div class="why-visual reveal">
       <div class="feature-image-wrap">
-        <img src="images/services/approach.jpg" alt="The ParaRobo approach" class="feature-image">
+        <img src="images/services/approach.jpg"
+          alt="The ParaRobo approach" class="feature-image">
       </div>
     </div>
 
     <div class="why-copy reveal">
-      <span class="eyebrow light">07 — THE PARAROBO APPROACH</span>
-      <h2>Curiosity drives us.<br><em>Possibility defines us.</em></h2>
-      <p>
+      <span class="eyebrow light" data-i18n="approachEyebrow">
+        07 — THE PARAROBO APPROACH
+      </span>
+
+      <h2>
+        <span data-i18n="approachTitle">Curiosity drives us.</span><br>
+        <em data-i18n="approachEmphasis">Possibility defines us.</em>
+      </h2>
+
+      <p data-i18n="approachDescription">
         We believe great technology begins with understanding real-world challenges.
         Our approach brings ideas, engineering and creativity together.
       </p>
 
       <div class="why-points">
-        <div>✦ Think beyond the obvious</div>
-        <div>✦ Build with purpose</div>
-        <div>✦ Keep learning and evolving</div>
-        <div>✦ Turn ideas into meaningful experiences</div>
+        <div data-i18n="approachPoint1">✦ Think beyond the obvious</div>
+        <div data-i18n="approachPoint2">✦ Build with purpose</div>
+        <div data-i18n="approachPoint3">✦ Keep learning and evolving</div>
+        <div data-i18n="approachPoint4">✦ Turn ideas into meaningful experiences</div>
       </div>
 
-      <button class="gold-button open-contact">Let's build something meaningful ↗</button>
+      <button class="gold-button open-contact" data-i18n="approachButton">
+        Let's build something meaningful ↗
+      </button>
     </div>
+
   </div>
 </section>
 
 <!-- FUTURE -->
 <section class="innovation section" id="innovation">
   <div class="container innovation-layout">
+
     <div class="innovation-copy reveal">
-      <span class="eyebrow">08 — LOOKING AHEAD</span>
-      <h2>The future isn't something we wait for.<br><em>It's something we build.</em></h2>
-      <p>
+      <span class="eyebrow" data-i18n="futureEyebrow">
+        08 — LOOKING AHEAD
+      </span>
+
+      <h2 data-i18n="futureTitle">
+        The future isn't something we wait for.
+      </h2>
+      <h2><em data-i18n="futureEmphasis">It's something we build.</em></h2>
+
+      <p data-i18n="futureDescription">
         Artificial intelligence, automation and connected technologies are changing
         how the world works. We believe in exploring these possibilities to solve
         real challenges.
       </p>
-      <button class="gold-button open-contact">Explore possibilities ↗</button>
+
+      <button class="gold-button open-contact" data-i18n="futureButton">
+        Explore possibilities ↗
+      </button>
     </div>
 
     <div class="innovation-visual reveal">
       <div class="feature-image-wrap">
-        <img src="images/services/future.jpg" alt="The future of technology" class="feature-image">
+        <img src="images/services/future.jpg"
+          alt="The future of technology" class="feature-image">
       </div>
     </div>
+
   </div>
 </section>
 
 <!-- FAQ -->
 <section class="faq section" id="faq">
   <div class="container">
+
     <div class="section-heading reveal">
       <div>
-        <span class="eyebrow">09 — QUESTIONS & ANSWERS</span>
-        <h2>A few things<br><em>you might wonder.</em></h2>
+        <span class="eyebrow" data-i18n="faqEyebrow">
+          09 — QUESTIONS & ANSWERS
+        </span>
+        <h2>
+          <span data-i18n="faqTitle">A few things</span><br>
+          <em data-i18n="faqEmphasis">you might wonder.</em>
+        </h2>
       </div>
-      <p>Some useful information about ParaRobo and the way we work.</p>
+
+      <p data-i18n="faqDescription">
+        Some useful information about ParaRobo and the way we work.
+      </p>
     </div>
 
     <div class="faq-list">
+
       <details>
-        <summary>What does ParaRobo do?<span>+</span></summary>
-        <p>ParaRobo explores technology and innovation through software development, digital solutions, AI, robotics and related services.</p>
+        <summary>
+          <span data-i18n="faqQuestion1">What does ParaRobo do?</span>
+          <span class="faq-symbol">+</span>
+        </summary>
+        <p data-i18n="faqAnswer1">
+          ParaRobo explores technology and innovation through software development,
+          digital solutions, AI, robotics and related services.
+        </p>
       </details>
 
       <details>
-        <summary>Can I discuss a custom project?<span>+</span></summary>
-        <p>Yes. Use the Let's Connect button to share your project idea and enquiry.</p>
+        <summary>
+          <span data-i18n="faqQuestion2">Can I discuss a custom project?</span>
+          <span class="faq-symbol">+</span>
+        </summary>
+        <p data-i18n="faqAnswer2">
+          Yes. Use the Let's Connect button to share your project idea and enquiry.
+        </p>
       </details>
 
       <details>
-        <summary>Does ParaRobo work with different industries?<span>+</span></summary>
-        <p>Our work and technology interests span multiple sectors, with solutions shaped around individual requirements.</p>
+        <summary>
+          <span data-i18n="faqQuestion3">Does ParaRobo work with different industries?</span>
+          <span class="faq-symbol">+</span>
+        </summary>
+        <p data-i18n="faqAnswer3">
+          Our work and technology interests span multiple sectors, with solutions
+          shaped around individual requirements.
+        </p>
       </details>
 
       <details>
-        <summary>How can I get in touch?<span>+</span></summary>
-        <p>Open the contact form using any Let's Connect button on this page.</p>
+        <summary>
+          <span data-i18n="faqQuestion4">How can I get in touch?</span>
+          <span class="faq-symbol">+</span>
+        </summary>
+        <p data-i18n="faqAnswer4">
+          Open the contact form using any Let's Connect button on this page.
+        </p>
       </details>
+
     </div>
   </div>
 </section>
 
 <!-- FINAL CTA -->
 <section class="final-cta">
-  <span class="eyebrow light">THE FUTURE STARTS WITH AN IDEA</span>
-  <h2>Let's build something<br><em>meaningful.</em></h2>
-  <button class="gold-button open-contact">Start a conversation ↗</button>
+  <span class="eyebrow light" data-i18n="finalEyebrow">
+    THE FUTURE STARTS WITH AN IDEA
+  </span>
+
+  <h2>
+    <span data-i18n="finalTitle">Let's build something</span><br>
+    <em data-i18n="finalEmphasis">meaningful.</em>
+  </h2>
+
+  <button class="gold-button open-contact" data-i18n="finalButton">
+    Start a conversation ↗
+  </button>
 </section>
 
 </main>
@@ -473,90 +709,234 @@
 <!-- FOOTER -->
 <footer class="footer">
   <div class="container footer-grid">
+
     <div class="footer-brand">
       <img src="images/brand/logo-pararobo.png" alt="ParaRobo logo">
-      <p>Ideas into innovation.<br>Possibilities into reality.</p>
+      <p data-i18n="footerTagline">
+        Ideas into innovation.<br>Possibilities into reality.
+      </p>
     </div>
 
     <div class="footer-links">
-      <h4>EXPLORE</h4>
-      <a href="#home">Home</a>
-      <a href="#odisha">Odisha</a>
-      <a href="#about">About Us</a>
-      <a href="#journey">Our Journey</a>
+      <h4 data-i18n="footerExplore">EXPLORE</h4>
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#odisha" data-i18n="navOdisha">Odisha</a>
+      <a href="#about" data-i18n="navAbout">About Us</a>
+      <a href="#journey" data-i18n="navJourney">Our Journey</a>
     </div>
 
     <div class="footer-links">
-      <h4>DISCOVER</h4>
-      <a href="#services">Services</a>
-      <a href="#industries">Industries</a>
-      <a href="#process">Our Process</a>
-      <a href="#faq">FAQ</a>
+      <h4 data-i18n="footerDiscover">DISCOVER</h4>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#industries" data-i18n="navIndustries">Industries</a>
+      <a href="#process" data-i18n="navProcess">Our Process</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
     </div>
 
     <div class="footer-links">
-      <h4>CONNECT</h4>
-      <button class="footer-contact open-contact">Let's Connect ↗</button>
+      <h4 data-i18n="footerConnect">CONNECT</h4>
+      <button class="footer-contact open-contact" data-i18n="connect">
+        Let's Connect ↗
+      </button>
     </div>
+
   </div>
 
   <div class="container footer-bottom">
     <span>© <span id="year"></span> ParaRobo. All rights reserved.</span>
-    <a href="#home">BACK TO TOP ↑</a>
+    <a href="#home" data-i18n="backTop">BACK TO TOP ↑</a>
   </div>
 </footer>
 
-<!-- WHATSAPP -->
-<a class="whatsapp-float" id="whatsappButton" href="#" target="_blank" aria-label="WhatsApp">☏</a>
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp-float"
+   id="whatsappButton"
+   href="#"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with ParaRobo on WhatsApp">
 
-<!-- SERVICE MODAL -->
-<div class="service-modal" id="serviceModal" aria-hidden="true">
-  <div class="service-backdrop" data-close-service></div>
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor"
+      d="M16.02 3C8.85 3 3.02 8.81 3.02 15.97c0 2.28.6 4.5 1.75 6.46L3 29l6.75-1.76a13 13 0 0 0 6.27 1.6h.01c7.16 0 12.99-5.82 13-12.98A12.92 12.92 0 0 0 16.02 3Zm0 23.65h-.01c-1.93 0-3.82-.52-5.47-1.5l-.4-.24-4.01 1.05 1.07-3.91-.26-.41a10.7 10.7 0 0 1-1.64-5.67c0-5.91 4.81-10.72 10.73-10.72 2.87 0 5.56 1.12 7.59 3.15a10.66 10.66 0 0 1 3.14 7.59c0 5.91-4.82 10.66-10.74 10.66Zm5.89-8.02c-.32-.16-1.9-.94-2.2-1.05-.3-.11-.51-.16-.72.16-.21.32-.83 1.05-1.02 1.27-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.84-1.59-1.88-1.78-2.2-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.99-2.37-.26-.62-.53-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66 0 1.57 1.15 3.08 1.31 3.29.16.21 2.26 3.45 5.47 4.84.76.33 1.36.52 1.83.67.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37Z"/>
+  </svg>
+</a>
 
-  <div class="service-panel" role="dialog" aria-modal="true">
-    <button class="modal-close" type="button" data-close-service>×</button>
-    <span class="eyebrow">PARAROBO CAPABILITIES</span>
+<!-- ROBOT ASSISTANT -->
+<div class="robot-assistant" id="robotAssistant">
+
+  <button class="robot-launcher"
+    id="robotLauncher"
+    aria-label="Open ParaRobo assistant"
+    aria-expanded="false">
+
+    <img src="images/portfolio/robot.jpg" alt="ParaRobo robot assistant">
+    <span class="robot-online-dot"></span>
+  </button>
+
+  <section class="robot-chat" id="robotChat"
+    aria-label="ParaRobo virtual assistant"
+    aria-hidden="true">
+
+    <div class="robot-chat-header">
+      <div class="robot-header-avatar">
+        <img src="images/portfolio/robot.jpg" alt="">
+        <span></span>
+      </div>
+
+      <div class="robot-header-info">
+        <strong>ParaRobo Assistant</strong>
+        <small id="robotOnlineText">Online · Here to help</small>
+      </div>
+
+      <button type="button" id="robotClose"
+        class="robot-close" aria-label="Close assistant">×</button>
+    </div>
+
+    <div class="robot-chat-body" id="robotMessages" aria-live="polite">
+      <!-- Greeting and choices are added by JavaScript -->
+    </div>
+
+    <form class="robot-input-area" id="robotForm">
+      <input
+      type="text"
+      id="robotInput"
+      placeholder="Ask me something..."
+      autocomplete="off"
+      aria-label="Ask the ParaRobo assistant"
+      >
+      
+      <!-- Voice input -->
+       <button
+       type="button"
+       id="robotMic"
+       class="robot-mic"
+       aria-label="Start voice input"
+       title="Speak to the assistant"
+       >
+       <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="9" y="2" width="6" height="13" rx="3"
+        fill="none" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M5 11a7 7 0 0 0 14 0M12 18v4m-4 0h8"
+        fill="none" stroke="currentColor"
+        stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <!-- Send text -->
+     <button type="submit" aria-label="Send message">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 12 20 4 14 20 11 13 4 12Z"
+        fill="none" stroke="currentColor"
+        stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="m11 13 9-9" fill="none"
+        stroke="currentColor" stroke-width="1.8"/>
+      </svg>
+    </button>
+  </form>
+
+    <div class="robot-chat-footer" data-i18n="robotFooter">
+      Powered by ParaRobo · Your digital guide
+    </div>
+
+  </section>
+</div>
+
+<!-- SERVICE DETAIL MODAL -->
+<div class="service-modal" id="serviceModal"
+  aria-hidden="true">
+
+  <div class="modal-backdrop" data-close-service></div>
+
+  <div class="modal-panel service-panel"
+    role="dialog" aria-modal="true"
+    aria-labelledby="serviceTitle">
+
+    <button class="modal-close" data-close-service
+      aria-label="Close service details">×</button>
+
+    <span class="eyebrow" data-i18n="serviceModalEyebrow">
+      EXPLORE OUR SERVICES
+    </span>
+
     <h2 id="serviceTitle"></h2>
     <p id="serviceDescription"></p>
-    <button class="gold-button open-contact service-enquire">Discuss your project ↗</button>
+
+    <button class="gold-button service-enquire"
+      data-i18n="serviceEnquire">
+      Enquire about this service ↗
+    </button>
+
   </div>
 </div>
 
 <!-- CONTACT MODAL -->
-<div class="contact-modal" id="contactModal" aria-hidden="true">
+<div class="contact-modal" id="contactModal"
+  aria-hidden="true">
+
   <div class="modal-backdrop" data-close-modal></div>
 
-  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-    <button class="modal-close" type="button" data-close-modal>×</button>
+  <div class="modal-panel contact-panel"
+    role="dialog" aria-modal="true"
+    aria-labelledby="contactTitle">
 
-    <span class="eyebrow">A GOOD IDEA STARTS WITH A HELLO</span>
-    <h2 id="modalTitle">Let's connect.</h2>
-    <p class="modal-description">Tell us what you have in mind. We'd love to hear from you.</p>
+    <button class="modal-close" data-close-modal
+      aria-label="Close contact form">×</button>
 
-    <form id="contactForm" novalidate>
-      <input id="fullName" name="name" type="text" placeholder="Your Full Name" autocomplete="name" required minlength="2">
-      <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+    <span class="eyebrow" data-i18n="contactEyebrow">
+      LET'S START A CONVERSATION
+    </span>
 
+    <h2 id="contactTitle" data-i18n="contactTitle">
+      Tell us about your idea.
+    </h2>
+
+    <p data-i18n="contactDescription">
+      Share a few details and let's explore what's possible.
+    </p>
+
+    <form id="contactForm">
+
+      <label for="fullName" data-i18n="formName">Full Name</label>
+      <input type="text" id="fullName" name="name"
+        placeholder="Your name" required minlength="2">
+
+      <label for="email" data-i18n="formEmail">Email Address</label>
+      <input type="email" id="email" name="email"
+        placeholder="name@example.com" required>
+
+      <label for="phone" data-i18n="formPhone">Mobile Number</label>
       <div class="phone-field">
         <span>+91</span>
-        <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="10" pattern="[6-9][0-9]{9}" placeholder="9876543210" required>
+        <input type="tel" id="phone" name="phone"
+          placeholder="10-digit mobile number"
+          inputmode="numeric" maxlength="10"
+          pattern="[6-9][0-9]{9}" required>
       </div>
 
+      <label for="interest" data-i18n="formInterest">I'm interested in</label>
       <select id="interest" name="interest" required>
-        <option value="">Select your interest</option>
-        <option>Software Development</option>
-        <option>Web Development</option>
-        <option>AI & Machine Learning</option>
-        <option>Robotics & Engineering</option>
-        <option>Digital Marketing</option>
-        <option>Other</option>
+        <option value="" data-i18n="formChoose">Choose a service</option>
+        <option value="Robotics & Engineering" data-i18n="serviceRobotics">Robotics & Engineering</option>
+        <option value="AI & Machine Learning" data-i18n="serviceAI">AI & Machine Learning</option>
+        <option value="Web & App Development" data-i18n="serviceWeb">Web & App Development</option>
+        <option value="STEM & Innovation" data-i18n="serviceSTEM">STEM & Innovation</option>
+        <option value="Automation & IoT" data-i18n="serviceAutomation">Automation & IoT</option>
+        <option value="Digital Experiences" data-i18n="serviceDesign">Digital Experiences</option>
+        <option value="Other" data-i18n="formOther">Other</option>
       </select>
 
-      <textarea id="message" name="message" rows="4" placeholder="Tell us about your idea..." required minlength="10"></textarea>
+      <label for="message" data-i18n="formMessage">Your Message</label>
+      <textarea id="message" name="message"
+        rows="4" placeholder="Tell us about your idea..."
+        required></textarea>
 
-      <button class="gold-button submit-button" type="submit">Continue to Email ↗</button>
-      <p class="form-note">Your email application will open with your enquiry prepared.</p>
-      <p class="form-status" id="formStatus" aria-live="polite"></p>
+      <button type="submit" class="gold-button form-submit"
+        data-i18n="formSubmit">
+        Continue to Email ↗
+      </button>
+
+      <p id="formStatus" class="form-status" aria-live="polite"></p>
+
     </form>
   </div>
 </div>
