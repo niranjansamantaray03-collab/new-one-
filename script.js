@@ -387,7 +387,7 @@ document.addEventListener("DOMContentLoaded", () => {
       formSubmit: "ईमेल पर आगे बढ़ें ↗",
 
       robotFooter: "ParaRobo द्वारा · आपका डिजिटल सहायक",
-      robotGreeting: "नमस्ते! आप कैसे हैं? \nमैं आपका ParaRobo सहायक हूँ। आज आप वेबसाइट का कौन-सा भाग देखना चाहेंगे?",
+      robotGreeting: "नमस्ते! आप कैसे हैं? 👋\nमैं आपका ParaRobo सहायक हूँ। आज आप वेबसाइट का कौन-सा भाग देखना चाहेंगे?",
       robotPrompt: "नीचे कोई सेक्शन चुनें या उसका नाम लिखें।",
       robotPlaceholder: "मुझसे कुछ पूछें...",
       robotOnline: "ऑनलाइन · आपकी सहायता के लिए",
@@ -578,7 +578,7 @@ document.addEventListener("DOMContentLoaded", () => {
       formSubmit: "ଇମେଲ୍ କୁ ଆଗକୁ ବଢ଼ନ୍ତୁ ↗",
 
       robotFooter: "ParaRobo ଦ୍ୱାରା · ଆପଣଙ୍କ ଡିଜିଟାଲ୍ ସହାୟକ",
-      robotGreeting: "ନମସ୍କାର! ଆପଣ କେମିତି ଅଛନ୍ତି? \nମୁଁ ଆପଣଙ୍କ ParaRobo ସହାୟକ। ଆଜି ଆପଣ ୱେବସାଇଟ୍ ର କେଉଁ ବିଭାଗ ଦେଖିବାକୁ ଚାହାଁନ୍ତି?",
+      robotGreeting: "ନମସ୍କାର! ଆପଣ କେମିତି ଅଛନ୍ତି? 👋\nମୁଁ ଆପଣଙ୍କ ParaRobo ସହାୟକ। ଆଜି ଆପଣ ୱେବସାଇଟ୍ ର କେଉଁ ବିଭାଗ ଦେଖିବାକୁ ଚାହାଁନ୍ତି?",
       robotPrompt: "ନିମ୍ନରୁ ଏକ ବିଭାଗ ବାଛନ୍ତୁ କିମ୍ବା ଏହାର ନାମ ଲେଖନ୍ତୁ।",
       robotPlaceholder: "ମୋତେ କିଛି ପଚାରନ୍ତୁ...",
       robotOnline: "ଅନଲାଇନ୍ · ସହାୟତା ପାଇଁ ପ୍ରସ୍ତୁତ",
@@ -1232,7 +1232,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   };
 
-  const ROBOT_AUDIO_PATH = "./audio/";
+  const ROBOT_AUDIO_PATH = "../audio/";
 
 
   let robotCurrentAudio = null;
